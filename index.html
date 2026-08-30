@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="StyleCart modern fashion e-commerce store">
+
+    <title>StyleCart | Modern Fashion Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <a href="#home" class="logo">
+        Style<span>Cart</span>
+    </a>
+
+
+    <nav class="navigation">
+
+        <a href="#home">Home</a>
+
+        <a href="#shop">Shop</a>
+
+        <a href="#about">About</a>
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+
+    <div class="header-actions">
+
+        <button
+            id="wishlistHeader"
+            class="icon-button"
+            aria-label="Wishlist">
+
+            ♡
+
+        </button>
+
+
+        <button
+            id="cartButton"
+            class="cart-button">
+
+            🛒
+
+            <span id="cartCount">
+                0
+            </span>
+
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- ================= HERO ================= -->
+
+<main>
+
+<section
+    class="hero"
+    id="home">
+
+
+    <div class="hero-content">
+
+
+        <p class="eyebrow">
+            NEW COLLECTION 2026
+        </p>
+
+
+        <h1>
+
+            Style that speaks
+            <span>for you.</span>
+
+        </h1>
+
+
+        <p class="hero-text">
+
+            Discover modern fashion essentials
+            designed for everyday confidence,
+            comfort and style.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a
+                href="#shop"
+                class="primary-button">
+
+                Shop Collection
+
+            </a>
+
+
+            <a
+                href="#about"
+                class="secondary-button">
+
+                Explore More
+
+            </a>
+
+        </div>
+
+
+        <div class="hero-stats">
+
+            <div>
+
+                <strong>500+</strong>
+
+                <span>Products</span>
+
+            </div>
+
+
+            <div>
+
+                <strong>10K+</strong>
+
+                <span>Customers</span>
+
+            </div>
+
+
+            <div>
+
+                <strong>4.9</strong>
+
+                <span>Rating</span>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="hero-visual">
+
+        <div class="hero-card">
+
+            <span>
+                STYLE
+            </span>
+
+            <strong>
+                2026
+            </strong>
+
+            <small>
+                PREMIUM COLLECTION
+            </small>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features">
+
+    <div class="feature">
+
+        <div class="feature-icon">
+            🚚
+        </div>
+
+        <div>
+
+            <h3>
+                Free Shipping
+            </h3>
+
+            <p>
+                On orders over $50
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="feature">
+
+        <div class="feature-icon">
+            ↩
+        </div>
+
+        <div>
+
+            <h3>
+                Easy Returns
+            </h3>
+
+            <p>
+                30 day return policy
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="feature">
+
+        <div class="feature-icon">
+            🔒
+        </div>
+
+        <div>
+
+            <h3>
+                Secure Payment
+            </h3>
+
+            <p>
+                Safe checkout
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="feature">
+
+        <div class="feature-icon">
+            ⭐
+        </div>
+
+        <div>
+
+            <h3>
+                Top Quality
+            </h3>
+
+            <p>
+                Carefully selected
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= SHOP ================= -->
+
+<section
+    class="shop"
+    id="shop">
+
+
+    <div class="section-header">
+
+
+        <div>
+
+            <p class="eyebrow">
+                OUR COLLECTION
+            </p>
+
+            <h2>
+                Featured Products
+            </h2>
+
+        </div>
+
+
+
+        <div class="shop-tools">
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search products...">
+
+                <span>
+                    🔍
+                </span>
+
+            </div>
+
+
+            <select id="categoryFilter">
+
+                <option value="all">
+                    All Products
+                </option>
+
+                <option value="men">
+                    Men's Wear
+                </option>
+
+                <option value="footwear">
+                    Footwear
+                </option>
+
+                <option value="outerwear">
+                    Outerwear
+                </option>
+
+            </select>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- PRODUCTS -->
+
+    <div
+        class="products"
+        id="productContainer">
+
+
+
+        <!-- T-SHIRT -->
+
+        <article
+            class="product-card"
+            data-name="Classic T-Shirt"
+            data-category="men">
+
+
+            <div class="product-image">
+
+                <span class="product-badge">
+                    NEW
+                </span>
+
+
+                <button
+                    class="wishlist"
+                    aria-label="Add to wishlist">
+
+                    ♡
+
+                </button>
+
+
+                <img
+                    src="images/shirt-t.jpg"
+                    alt="Classic T-Shirt">
+
+            </div>
+
+
+            <div class="product-details">
+
+
+                <p class="product-category">
+                    MEN'S WEAR
+                </p>
+
+
+                <h3>
+                    Classic T-Shirt
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★★
+                    <span>
+                        (24)
+                    </span>
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <strong>
+                        $24
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        data-name="Classic T-Shirt"
+                        data-price="24">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+        </article>
+
+
+
+        <!-- JEANS -->
+
+        <article
+            class="product-card"
+            data-name="Urban Jeans"
+            data-category="men">
+
+
+            <div class="product-image">
+
+                <span class="product-badge sale">
+                    SALE
+                </span>
+
+
+                <button
+                    class="wishlist"
+                    aria-label="Add to wishlist">
+
+                    ♡
+
+                </button>
+
+
+                <img
+                    src="images/jeans.jpg"
+                    alt="Urban Jeans">
+
+            </div>
+
+
+            <div class="product-details">
+
+
+                <p class="product-category">
+                    MEN'S WEAR
+                </p>
+
+
+                <h3>
+                    Urban Jeans
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★★
+                    <span>
+                        (18)
+                    </span>
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <strong>
+                        $49
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        data-name="Urban Jeans"
+                        data-price="49">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+        </article>
+
+
+
+        <!-- SNEAKERS -->
+
+        <article
+            class="product-card"
+            data-name="Street Sneakers"
+            data-category="footwear">
+
+
+            <div class="product-image">
+
+                <span class="product-badge">
+                    POPULAR
+                </span>
+
+
+                <button
+                    class="wishlist"
+                    aria-label="Add to wishlist">
+
+                    ♡
+
+                </button>
+
+
+                <img
+                    src="images/sneakers.jpg"
+                    alt="Street Sneakers">
+
+            </div>
+
+
+            <div class="product-details">
+
+
+                <p class="product-category">
+                    FOOTWEAR
+                </p>
+
+
+                <h3>
+                    Street Sneakers
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★★
+                    <span>
+                        (31)
+                    </span>
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <strong>
+                        $69
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        data-name="Street Sneakers"
+                        data-price="69">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+        </article>
+
+
+
+        <!-- JACKET -->
+
+        <article
+            class="product-card"
+            data-name="Daily Jacket"
+            data-category="outerwear">
+
+
+            <div class="product-image">
+
+
+                <button
+                    class="wishlist"
+                    aria-label="Add to wishlist">
+
+                    ♡
+
+                </button>
+
+
+                <img
+                    src="images/jacket.jpg"
+                    alt="Daily Jacket">
+
+            </div>
+
+
+            <div class="product-details">
+
+
+                <p class="product-category">
+                    OUTERWEAR
+                </p>
+
+
+                <h3>
+                    Daily Jacket
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★★
+                    <span>
+                        (12)
+                    </span>
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <strong>
+                        $79
+                    </strong>
+
+
+                    <button
+                        class="add-cart"
+                        data-name="Daily Jacket"
+                        data-price="79">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+
+
+    <div
+        id="noResults"
+        class="no-results">
+
+        <h3>
+            No products found
+        </h3>
+
+        <p>
+            Try another search.
+        </p>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ================= ABOUT ================= -->
+
+<section
+    class="about"
+    id="about">
+
+
+    <div class="about-content">
+
+        <p class="eyebrow">
+            ABOUT STYLECART
+        </p>
+
+        <h2>
+            Simple style.
+            <span>Made better.</span>
+        </h2>
+
+        <p>
+
+            StyleCart brings together modern
+            essentials that are comfortable,
+            versatile and designed for everyday life.
+
+        </p>
+
+
+        <a
+            href="#shop"
+            class="primary-button">
+
+            Shop Now →
+
+        </a>
+
+    </div>
+
+
+    <div class="about-number">
+        01
+    </div>
+
+
+</section>
+
+
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+    <div>
+
+        <p class="eyebrow">
+            STAY UPDATED
+        </p>
+
+        <h2>
+            Get style updates.
+        </h2>
+
+        <p>
+            Join our newsletter for new arrivals
+            and special offers.
+        </p>
+
+    </div>
+
+
+    <form id="newsletterForm">
+
+        <input
+            type="email"
+            id="emailInput"
+            placeholder="Your email address"
+            required>
+
+        <button type="submit">
+            Subscribe
+        </button>
+
+    </form>
+
+</section>
+
+
+
+<!-- ================= CONTACT ================= -->
+
+<section
+    class="contact"
+    id="contact">
+
+
+    <p class="eyebrow">
+        CONTACT
+    </p>
+
+    <h2>
+        Let's talk.
+    </h2>
+
+    <p>
+        hello@stylecart.demo
+    </p>
+
+</section>
+
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="logo">
+        Style<span>Cart</span>
+    </div>
+
+    <p>
+        © 2026 StyleCart · Demo E-commerce Website
+    </p>
+
+</footer>
+
+
+
+<!-- ================= CART OVERLAY ================= -->
+
+<div
+    class="cart-overlay"
+    id="cartOverlay">
+</div>
+
+
+
+<!-- ================= CART SIDEBAR ================= -->
+
+<aside
+    class="cart-sidebar"
+    id="cartSidebar">
+
+
+    <div class="cart-header">
+
+        <div>
+
+            <p class="eyebrow">
+                SHOPPING BAG
+            </p>
+
+            <h2>
+                Your Cart
+            </h2>
+
+        </div>
+
+
+        <button
+            id="closeCart"
+            class="close-cart">
+
+            ✕
+
+        </button>
+
+    </div>
+
+
+
+    <div
+        id="cartItems"
+        class="cart-items">
+
+    </div>
+
+
+
+    <div class="cart-footer">
+
+
+        <div class="cart-total">
+
+            <span>
+                Subtotal
+            </span>
+
+            <strong>
+                $<span id="cartTotal">
+                    0.00
+                </span>
+            </strong>
+
+        </div>
+
+
+        <button
+            id="checkoutButton"
+            class="checkout-button">
+
+            Proceed to Checkout
+
+        </button>
+
+
+        <p class="secure-text">
+            🔒 Secure demo checkout
+        </p>
+
+    </div>
+
+
+</aside>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
